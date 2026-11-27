@@ -1,0 +1,12 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Stryde RP
+  structure:
+    - type: space
+      key: space-informations
+      title: Stryde RP
+      path: wiki
+      default: true
+      content:
+        directory: ./
+        language: fr
