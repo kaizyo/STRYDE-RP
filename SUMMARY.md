@@ -1,4 +1,4 @@
-# Sommaire
+# Table of contents
 
 * [Accueil](README.md)
 * [Index A → Z](index-az.md)
@@ -33,6 +33,7 @@
   * [Agence immobilière](metiers/immobilier.md)
   * [Restauration](metiers/restauration.md)
   * [Concessionnaire](metiers/concessionnaire.md)
+  * [Gouvernement](guide-stryde-rp/metiers/gouvernement.md)
 * [Activités](activites/README.md)
   * [Pêche](activites/peche.md)
   * [Fabrication](activites/fabrication.md)
