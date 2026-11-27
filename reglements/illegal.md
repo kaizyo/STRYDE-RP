@@ -7,9 +7,19 @@ layout:
     visible: true
   description:
     visible: true
+  tableOfContents:
+    visible: true
   outline:
     visible: true
   pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
     visible: true
 ---
 
@@ -23,11 +33,11 @@ L'illégal, c'est une histoire qu'on raconte — pas un mode de jeu pour farmer.
 
 ## Avant de passer à l'action
 
-| Condition | En clair |
-| --- | --- |
-| **Un motif** | Une dette, un territoire, une trahison, un contrat. Quelque chose qui existait avant la scène. |
-| **Une préparation** | Repérage, matériel, plan. Une attaque improvisée en 30 secondes n'en est pas une. |
-| **Une sortie** | Ton personnage doit avoir prévu quoi faire si ça tourne mal. Y compris se rendre. |
+| Condition           | En clair                                                                                       |
+| ------------------- | ---------------------------------------------------------------------------------------------- |
+| **Un motif**        | Une dette, un territoire, une trahison, un contrat. Quelque chose qui existait avant la scène. |
+| **Une préparation** | Repérage, matériel, plan. Une attaque improvisée en 30 secondes n'en est pas une.              |
+| **Une sortie**      | Ton personnage doit avoir prévu quoi faire si ça tourne mal. Y compris se rendre.              |
 
 ## Pendant la scène
 
@@ -53,15 +63,13 @@ L'illégal, c'est une histoire qu'on raconte — pas un mode de jeu pour farmer.
 
 ## Groupes et organisations
 
-| Point | En clair |
-| --- | --- |
-| Création | Un groupe se construit en RP : une histoire, des membres, un territoire ou une activité. |
-| Recrutement | Les membres se rencontrent en ville, pas uniquement sur Discord. |
-| Conflits | Une guerre entre groupes se déclenche pour une raison, et peut se terminer par une négociation. |
-| Dissolution | Un groupe qui tombe laisse des traces : dettes, rancunes, successions. |
+| Point       | En clair                                                                                        |
+| ----------- | ----------------------------------------------------------------------------------------------- |
+| Création    | Un groupe se construit en RP : une histoire, des membres, un territoire ou une activité.        |
+| Recrutement | Les membres se rencontrent en ville, pas sur discord.                                           |
+| Conflits    | Une guerre entre groupes se déclenche pour une raison, et peut se terminer par une négociation. |
+| Dissolution | Un groupe qui tombe laisse des traces : dettes, rancunes, successions.                          |
 
-{% hint style="warning" %}
-🚧 **À valider.** Les limites chiffrées (nombre de participants, zones protégées, temps d'attente entre deux scènes) seront fixées par l'équipe.
-{% endhint %}
 
-<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-users">:users:</i></h3></td><td><strong>Organisations</strong></td><td>Monter un groupe.</td><td><a href="../activites/organisations.md">organisations</a></td></tr><tr><td><h3><i class="fa-book-open">:book-open:</i></h3></td><td><strong>Règlement général</strong></td><td>Les règles de base.</td><td><a href="general.md">general</a></td></tr></tbody></table>
+
+<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th><th data-hidden data-card-cover data-type="image">Cover image</th></tr></thead><tbody><tr><td><h3><i class="fa-users">:users:</i></h3></td><td><strong>Organisations</strong></td><td>Monter un groupe.</td><td><a href="../activites/organisations.md">organisations.md</a></td><td><a href="../.gitbook/assets/cover-organisations.png">cover-organisations.png</a></td></tr><tr><td><h3><i class="fa-book-open">:book-open:</i></h3></td><td><strong>Règlement général</strong></td><td>Les règles de base.</td><td><a href="general.md">general.md</a></td><td><a href="../.gitbook/assets/cover-general.png">cover-general.png</a></td></tr></tbody></table>

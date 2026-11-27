@@ -7,9 +7,19 @@ layout:
     visible: true
   description:
     visible: true
+  tableOfContents:
+    visible: true
   outline:
     visible: true
   pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
     visible: true
 ---
 
@@ -47,12 +57,12 @@ Les modalités de connexion sont sur la page [Nous rejoindre](nous-rejoindre.md)
 
 ## Tes 10 premières minutes en ville
 
-| Minute | Ce que tu fais |
-| :-: | --- |
-| 0 – 2 | Regarde autour de toi. Ouvre ton [téléphone](../guides/telephone.md) et ton [inventaire](../guides/inventaire.md). |
-| 2 – 5 | Parle à quelqu'un. N'importe qui. C'est la seule chose qui lance une histoire. |
-| 5 – 8 | Trouve un [petit boulot](../metiers/README.md) ou une [activité](../activites/README.md) pour tes premiers billets. |
-| 8 – 10 | Pose-toi une question : qu'est-ce que ton personnage veut, dans un mois ? |
+| Minute | Ce que tu fais                                                                                                     |
+| :----: | ------------------------------------------------------------------------------------------------------------------ |
+|  0 – 2 | Regarde autour de toi. Ouvre ton [téléphone](../guides/telephone.md) et ton [inventaire](../guides/inventaire.md). |
+|  2 – 5 | Parle à quelqu'un. N'importe qui. C'est la seule chose qui lance une histoire.                                     |
+|  5 – 8 | Trouve un [petit boulot](../metiers/) ou une [activité](../activites/) pour tes premiers billets.                  |
+| 8 – 10 | Pose-toi une question : qu'est-ce que ton personnage veut, dans un mois ?                                          |
 
 {% hint style="success" %}
 **L'erreur du débutant :** courir après l'argent. Les joueurs dont on se souvient sont ceux qui ont une histoire, pas ceux qui ont une supercar.
@@ -60,4 +70,4 @@ Les modalités de connexion sont sur la page [Nous rejoindre](nous-rejoindre.md)
 
 ## Les pages utiles
 
-<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-user">:user:</i></h3></td><td><strong>Créer son personnage</strong></td><td>Lui donner une vraie vie.</td><td><a href="../guides/personnage.md">personnage</a></td></tr><tr><td><h3><i class="fa-keyboard">:keyboard:</i></h3></td><td><strong>Touches et commandes</strong></td><td>Les raccourcis du serveur.</td><td><a href="../guides/commandes.md">commandes</a></td></tr><tr><td><h3><i class="fa-magnifying-glass">:magnifying-glass:</i></h3></td><td><strong>Index A → Z</strong></td><td>Chaque mot expliqué.</td><td><a href="../index-az.md">index-az</a></td></tr></tbody></table>
+<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th><th data-hidden data-card-cover data-type="image">Cover image</th></tr></thead><tbody><tr><td><h3><i class="fa-user">:user:</i></h3></td><td><strong>Créer son personnage</strong></td><td>Lui donner une vraie vie.</td><td><a href="../guides/personnage.md">personnage.md</a></td><td><a href="../.gitbook/assets/cover-personnage.png">cover-personnage.png</a></td></tr><tr><td><h3><i class="fa-keyboard">:keyboard:</i></h3></td><td><strong>Touches et commandes</strong></td><td>Les raccourcis du serveur.</td><td><a href="../guides/commandes.md">commandes.md</a></td><td><a href="../.gitbook/assets/cover-commandes.png">cover-commandes.png</a></td></tr><tr><td><h3><i class="fa-magnifying-glass">:magnifying-glass:</i></h3></td><td><strong>Index A → Z</strong></td><td>Chaque mot expliqué.</td><td><a href="../index-az.md">index-az.md</a></td><td><a href="../.gitbook/assets/cover-index-az.png">cover-index-az.png</a></td></tr></tbody></table>
