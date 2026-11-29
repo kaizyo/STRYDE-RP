@@ -7,12 +7,12 @@ icon: wrench
 
 ## Le métier en un coup d'œil
 
-| Mission | En quoi ça consiste |
-| --- | --- |
-| **Dépannage** | Tu te déplaces sur appel pour remettre un véhicule en état. |
-| **Réparation** | Carrosserie, moteur, remise en service à l'atelier. |
-| **Amélioration** | Performance et esthétique. |
-| **Remorquage** | Récupération d'un véhicule immobilisé. |
+| Mission          | En quoi ça consiste                                         |
+| ---------------- | ----------------------------------------------------------- |
+| **Dépannage**    | Tu te déplaces sur appel pour remettre un véhicule en état. |
+| **Réparation**   | Carrosserie, moteur, remise en service à l'atelier.         |
+| **Amélioration** | Performance et esthétique.                                  |
+| **Remorquage**   | Récupération d'un véhicule immobilisé.                      |
 
 ## Ce qu'il faut retenir
 
@@ -20,10 +20,8 @@ icon: wrench
 * Tes tarifs se négocient en RP, pas par message hors jeu.
 * Ce que tu vois dans un coffre ne te regarde pas — sauf si ton perso décide le contraire, et il en assumera les suites.
 
-{% hint style="warning" %}
-🚧 **À compléter.** La liste des prestations et des tarifs sera publiée par l'équipe.
-{% endhint %}
 
-{% content-ref url="README.md" %}
-[README.md](README.md)
+
+{% content-ref url="./" %}
+[.](./)
 {% endcontent-ref %}

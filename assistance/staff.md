@@ -39,12 +39,9 @@ Un seul signalement. Relancer ne l'accélère pas.
 
 ## Une preuve utile
 
-| ✅ Ça marche | ❌ Ça ne marche pas |
-| --- | --- |
-| Un clip non monté, avec le son | Une capture d'écran sans contexte |
-| Les minutes avant **et** après l'action | Un extrait de 3 secondes |
-| Le fichier d'origine | Une vidéo recompressée ou recadrée |
+| ✅ Ça marche                             | ❌ Ça ne marche pas                 |
+| --------------------------------------- | ---------------------------------- |
+| Un clip non monté, avec le son          | Une capture d'écran sans contexte  |
+| Les minutes avant **et** après l'action | Un extrait de 3 secondes           |
+| Le fichier d'origine                    | Une vidéo recompressée ou recadrée |
 
-{% hint style="warning" %}
-🚧 **À compléter.** Les canaux officiels et les délais de traitement seront ajoutés ici par l'équipe.
-{% endhint %}

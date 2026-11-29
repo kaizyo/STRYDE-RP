@@ -7,12 +7,12 @@ icon: coins
 
 ## D'où vient l'argent
 
-| Source | Rythme | Pour qui |
-| --- | --- | --- |
-| **Un métier** | Régulier, stable | Tout le monde, dès le début |
-| **Une activité** | Variable | [Pêche](../activites/peche.md), [fabrication](../activites/fabrication.md)… |
-| **Les services entre joueurs** | Irrégulier, souvent le plus rentable | Ceux qui ont un réseau |
-| **L'illégal** | Risqué | Ceux qui acceptent de tout perdre |
+| Source                         | Rythme                               | Pour qui                                                                    |
+| ------------------------------ | ------------------------------------ | --------------------------------------------------------------------------- |
+| **Un métier**                  | Régulier, stable                     | Tout le monde, dès le début                                                 |
+| **Une activité**               | Variable                             | [Pêche](../activites/peche.md), [fabrication](../activites/fabrication.md)… |
+| **Les services entre joueurs** | Irrégulier, souvent le plus rentable | Ceux qui ont un réseau                                                      |
+| **L'illégal**                  | Risqué                               | Ceux qui acceptent de tout perdre                                           |
 
 ## Les bons réflexes
 
@@ -24,6 +24,3 @@ icon: coins
 Les salaires et les prix évoluent avec l'équilibrage du serveur. Les annonces officielles font foi.
 {% endhint %}
 
-{% hint style="warning" %}
-🚧 **À compléter.** Procédures bancaires et moyens de paiement seront détaillés une fois vérifiés.
-{% endhint %}

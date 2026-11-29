@@ -7,11 +7,11 @@ icon: taxi
 
 ## Le métier en un coup d'œil
 
-| Mission | En quoi ça consiste |
-| --- | --- |
-| **Prise en charge** | Tu réponds aux demandes de course. |
-| **Trajet** | C'est là que tout se joue : la discussion. |
-| **Paiement** | Au compteur ou au forfait négocié. |
+| Mission             | En quoi ça consiste                        |
+| ------------------- | ------------------------------------------ |
+| **Prise en charge** | Tu réponds aux demandes de course.         |
+| **Trajet**          | C'est là que tout se joue : la discussion. |
+| **Paiement**        | Au compteur ou au forfait négocié.         |
 
 ## Ce qu'il faut retenir
 
@@ -19,10 +19,8 @@ icon: taxi
 * Un bon chauffeur écoute. Beaucoup d'intrigues commencent sur une banquette arrière.
 * Tu transportes, tu ne participes pas à une fuite. Sinon, tu en assumes les conséquences.
 
-{% hint style="warning" %}
-🚧 **À compléter.** Les tarifs et le fonctionnement de l'application taxi seront confirmés en jeu.
-{% endhint %}
 
-{% content-ref url="README.md" %}
-[README.md](README.md)
+
+{% content-ref url="./" %}
+[.](./)
 {% endcontent-ref %}

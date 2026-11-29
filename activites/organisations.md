@@ -9,11 +9,11 @@ icon: users
 
 Un groupe de personnages qui partagent une histoire, une hiérarchie et un objectif. Ça peut être un gang, un club, une association, une famille.
 
-| Ce qui fait un bon groupe | Ce qui fait un mauvais groupe |
-| --- | --- |
-| Une histoire commune | Un Discord et rien d'autre |
-| Des membres recrutés en jeu | Des membres recrutés par message |
-| Un objectif qui dépasse l'argent | Un objectif de farm |
+| Ce qui fait un bon groupe             | Ce qui fait un mauvais groupe              |
+| ------------------------------------- | ------------------------------------------ |
+| Une histoire commune                  | Un Discord et rien d'autre                 |
+| Des membres recrutés en jeu           | Des membres recrutés par message           |
+| Un objectif qui dépasse l'argent      | Un objectif de farm                        |
 | Des relations avec les autres groupes | Une guerre permanente contre tout le monde |
 
 ## Avant de te lancer
@@ -38,9 +38,7 @@ Fais-toi connaître en ville avant de chercher le conflit.
 {% endstep %}
 {% endstepper %}
 
-{% hint style="warning" %}
-🚧 **À compléter.** Les conditions officielles de création et de reconnaissance d'un groupe seront précisées par l'équipe.
-{% endhint %}
+
 
 {% content-ref url="../reglements/illegal.md" %}
 [illegal.md](../reglements/illegal.md)

@@ -7,12 +7,12 @@ icon: right-to-bracket
 
 ## Ce qu'il te faut
 
-| Élément | Détail |
-| --- | --- |
-| **GTA V** | Version PC légitime (Rockstar, Steam ou Epic). |
-| **FiveM** | À télécharger sur [fivem.net](https://fivem.net/). |
-| **Un micro** | Le serveur se joue en vocal. Indispensable. |
-| **Discord** | Pour les annonces, le support et les signalements. |
+| Élément      | Détail                                             |
+| ------------ | -------------------------------------------------- |
+| **GTA V**    | Version PC légitime (Rockstar, Steam ou Epic).     |
+| **FiveM**    | À télécharger sur [fivem.net](https://fivem.net/). |
+| **Un micro** | Le serveur se joue en vocal. Indispensable.        |
+| **Discord**  | Pour les annonces, le support et les signalements. |
 
 ## Les étapes
 
@@ -42,6 +42,3 @@ Nom, apparence, histoire. Voir [Création du personnage](../guides/personnage.md
 {% endstep %}
 {% endstepper %}
 
-{% hint style="warning" %}
-🚧 **À compléter.** Le lien Discord, l'adresse de connexion et les éventuelles modalités de candidature seront ajoutés ici par l'équipe.
-{% endhint %}

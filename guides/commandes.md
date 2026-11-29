@@ -11,32 +11,33 @@ Les touches sont personnalisables depuis les paramètres du jeu. Celles ci-desso
 
 ## Les indispensables
 
-| Fonction | Touche |
-| --- | :-: |
-| Interagir | 🚧 à confirmer |
-| Inventaire | 🚧 à confirmer |
-| Téléphone | 🚧 à confirmer |
-| Menu personnage | 🚧 à confirmer |
-| Menu métier | 🚧 à confirmer |
+| Fonction          | Touche |
+| ----------------- | :----: |
+| Interagir         |   ALT  |
+| Inventaire        |   TAB  |
+| Téléphone         |    G   |
+| Menu personnage   |   F5   |
+| Menu métier       |   F6   |
+| Menu organisation |   F7   |
+| Boutique          |   F1   |
 
 ## Communication
 
-| Fonction | Touche |
-| --- | :-: |
-| Parler (vocal) | 🚧 à confirmer |
-| Changer la portée de voix | 🚧 à confirmer |
-| Radio | 🚧 à confirmer |
-| Chat RP écrit | 🚧 à confirmer |
+| Fonction                  | Touche |
+| ------------------------- | :----: |
+| Parler (vocal)            |    N   |
+| Changer la portée de voix |   F11  |
+| Radio                     | ALT GR |
+| Chat                      |    T   |
 
 ## Véhicule
 
-| Fonction | Touche |
-| --- | :-: |
-| Moteur | 🚧 à confirmer |
-| Verrouiller / déverrouiller | 🚧 à confirmer |
-| Coffre | 🚧 à confirmer |
-| Clignotants / feux | 🚧 à confirmer |
+| Fonction                    | Touche |
+| --------------------------- | :----: |
+| Monter dans le VH           |    F   |
+| Verrouiller / déverrouiller |    U   |
+| Coffre                      |    L   |
+| Clignotants / feux          |    H   |
+| Gyrophare                   |    E   |
+| Radio                       |    N   |
 
-{% hint style="warning" %}
-🚧 **À compléter.** Les touches réelles seront renseignées après vérification en jeu. Les commandes administratives ne figureront pas dans ce guide public.
-{% endhint %}

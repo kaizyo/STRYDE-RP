@@ -22,6 +22,3 @@ icon: landmark
 * Tu es soumis aux mêmes lois que les autres. Un élu en faute se juge comme n'importe quel citoyen.
 * Sans interactions avec les habitants, le rôle n'existe pas : c'est un métier qui se joue en public.
 
-{% hint style="warning" %}
-🚧 **À compléter.** Les fonctions ouvertes, le mode de désignation et les pouvoirs exacts seront précisés par l'équipe.
-{% endhint %}

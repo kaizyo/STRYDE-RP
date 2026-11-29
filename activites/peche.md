@@ -37,6 +37,3 @@ Meilleur équipement, meilleures prises. La progression se fait sur la durée.
 La pêche est l'activité la plus accessible du serveur : aucun prérequis, aucun risque. Idéale pour tes premières heures.
 {% endhint %}
 
-{% hint style="warning" %}
-🚧 **À compléter.** Lieux, espèces, recettes et récompenses seront détaillés après équilibrage. Les taux internes ne seront pas publiés.
-{% endhint %}

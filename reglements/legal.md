@@ -58,8 +58,6 @@ Un uniforme ou un badge, c'est une responsabilité RP — pas un avantage de jeu
 * Les embauches se jouent en RP, pas par message Discord.
 * Les comptes de l'entreprise ne se confondent pas avec ceux du personnage.
 
-{% hint style="warning" %}
-🚧 **À valider.** Les règles propres à chaque métier et les conditions de recrutement seront publiées par les responsables concernés.
-{% endhint %}
+
 
 <table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-cover data-type="image">Cover image</th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-shield">:shield:</i></h3></td><td><strong>Police</strong></td><td>Le guide du métier.</td><td><a href="../.gitbook/assets/cover-police.png">cover-police.png</a></td><td><a href="../metiers/police.md">police.md</a></td></tr><tr><td><h3><i class="fa-heart-pulse">:heart-pulse:</i></h3></td><td><strong>EMS</strong></td><td>Le guide du métier.</td><td><a href="../.gitbook/assets/cover-ems.png">cover-ems.png</a></td><td><a href="../metiers/ems.md">ems.md</a></td></tr><tr><td><h3><i class="fa-landmark">:landmark:</i></h3></td><td><strong>Gouvernement</strong></td><td>Le guide du métier.</td><td><a href="../.gitbook/assets/cover-gouvernement.webp">cover-gouvernement.webp</a></td><td><a href="../guide-stryde-rp/metiers/gouvernement.md">gouvernement.md</a></td></tr><tr><td><h3><i class="fa-briefcase">:briefcase:</i></h3></td><td><strong>Tous les métiers</strong></td><td>La liste complète.</td><td><a href="../.gitbook/assets/cover-metiers.png">cover-metiers.png</a></td><td><a href="../metiers/">metiers</a></td></tr></tbody></table>

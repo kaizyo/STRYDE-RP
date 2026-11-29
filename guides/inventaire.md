@@ -11,13 +11,10 @@ Ton personnage ne peut pas tout porter. L'inventaire limite le poids et le nombr
 
 ## Bons réflexes
 
-| Réflexe | Pourquoi |
-| --- | --- |
-| Garde l'essentiel sur toi | Téléphone, papiers, de quoi manger et boire. |
-| Stocke le reste | Coffre de véhicule ou [logement](logements.md). |
-| Vérifie le poids avant une sortie | Un inventaire plein t'empêchera de ramasser quoi que ce soit. |
-| Signale toute duplication | Un objet qui se multiplie est un bug. Le garder, c'est du **use bug**. |
+| Réflexe                           | Pourquoi                                                               |
+| --------------------------------- | ---------------------------------------------------------------------- |
+| Garde l'essentiel sur toi         | Téléphone, papiers, de quoi manger et boire.                           |
+| Stocke le reste                   | Coffre de véhicule ou [logement](logements.md).                        |
+| Vérifie le poids avant une sortie | Un inventaire plein t'empêchera de ramasser quoi que ce soit.          |
+| Signale toute duplication         | Un objet qui se multiplie est un bug. Le garder, c'est du **use bug**. |
 
-{% hint style="warning" %}
-🚧 **À compléter.** Capacités, poids maximum et mécaniques exactes seront détaillés après vérification en jeu.
-{% endhint %}
