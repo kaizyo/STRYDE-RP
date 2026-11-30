@@ -27,51 +27,88 @@ layout:
 
 ![RÈGLEMENT HRP](../.gitbook/assets/v3-hrp.svg)
 
-## En une phrase
-
-Ton personnage peut être un criminel. **Toi, non.**
+##
 
 ## Respect
 
-| Règle               | En clair                                                                                                     |
-| ------------------- | ------------------------------------------------------------------------------------------------------------ |
-| Respect des joueurs | Pas d'insulte, de harcèlement, de propos discriminants, de menace. Ni en jeu, ni en vocal, ni sur Discord.   |
-| Respect du staff    | Tu peux contester une décision, calmement, via les canaux prévus. Pas en pleine scène.                       |
-| RP ≠ réel           | Ton perso se fait braquer, pas toi. Un conflit entre personnages ne devient jamais un conflit entre joueurs. |
-| Vie privée          | Aucune info réelle sur un autre joueur ne se partage sans son accord.                                        |
-
-## Intégrité du jeu
-
-| Règle                 | En clair                                                                       |
-| --------------------- | ------------------------------------------------------------------------------ |
-| Pas de triche         | Cheat, mod non autorisé, exploit, duplication : exclusion.                     |
-| Les bugs se signalent | Tu en trouves un, tu le remontes au support. L'utiliser, c'est du **use bug**. |
-| Pas de multi-comptes  | Un joueur, un compte.                                                          |
-| Pas de vente réelle   | Rien de ce qui est en jeu ne s'échange contre de l'argent réel.                |
+| Règle                   | En clair                                                                                                        |
+| ----------------------- | --------------------------------------------------------------------------------------------------------------- |
+| Respect Globale         | Aucun propos insultant, menaçant, discriminatoire, ou harcelant n'est autorisé.                                 |
+| Respect du staff        | Les membres de l'équipe doivent être respecter. Tout désaccord doit être exprimé calmement et sans agressivité. |
+| Respect entre personnes | Les désaccords ne doivent jamais devenir personnels. Rester respectueux , même en cas de conflit.               |
+| Vie privée              | Il est strictement interdit de partager des informations personnelles sur quelqu'un.                            |
 
 ## Signaler un problème
 
 {% stepper %}
 {% step %}
-### Finis la scène
+### Ouvrire un ticket&#x20;
 
-On ne coupe pas le RP pour régler un souci. Note ce qui s'est passé et continue.
+Contacte les responsables via un ticket  &#x20;
 {% endstep %}
 
 {% step %}
-### Rassemble les éléments
+### Explique la situation
 
-Date et heure approximatives, lieu, personnages concernés, et une preuve si tu en as une (clip, capture médal). Garde l'original, non monté.
+Présenter les faits clairement, avec des preuves ou des capture d'écran si possible&#x20;
 {% endstep %}
 
 {% step %}
-### Ouvre un ticket
+### Attente de réponse
 
-Passe par les canaux officiels. Reste factuel : ce que tu as vu, pas ce que tu en penses.
+Laisse les responsable voir ton ticket et te répondre )<br>
 {% endstep %}
 {% endstepper %}
 
+## À faire / à ne pas faire
 
+{% columns %}
+{% column %}
+### ✅ Oui
+
+
+
+* Ouvrir un ticket pour poser une question.
+* Demander de l'aide ou des explications.
+* Signaler un problème.
+* Faire une réclamation.
+* Contester une décision calmement.
+* Proposer une amélioration.
+* Donner ton avis ou faire une suggestion.
+* Demander des renseignements.
+* Signaler un comportement inapproprié.
+* Signaler un problème technique.
+* Demander une clarification du règlement.
+* Signaler une erreur ou un dysfonctionnement.
+
+
+
+
+{% endcolumn %}
+
+{% column %}
+### ❌ Non
+
+
+
+* Insulter ou manquer de respect aux autres.
+* Harceler ou menacer une personne.
+* Tenir des propos racistes ou discriminatoires.
+* Divulguer des informations personnelles sans autorisation.
+* Partager des conversations privées.
+* Usurper l'identité d'une autre personne.
+* Provoquer volontairement des conflits.
+* Faire du spam ou du flood.
+* Diffuser des rumeurs ou de fausses accusations.
+* Publier des contenus choquants ou inappropriés.
+* faire du chantage.
+* Contourner volontairement une sanction.
+* Harceler les responsables pour obtenir une réponse.
+* Publier des liens frauduleux ou dangereux.
+* Manquer de respect aux décisions de modération.
+* Régler des conflits par des attaques personnelles.
+{% endcolumn %}
+{% endcolumns %}
 
 {% content-ref url="../assistance/staff.md" %}
 [staff.md](../assistance/staff.md)

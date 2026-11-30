@@ -1,14 +1,12 @@
 # Table of contents
 
 * [Accueil](README.md)
-* [Index A → Z](index-az.md)
 
 ## RÈGLEMENT DE STRYDE RP
 
 * [Les règles en 30 secondes](reglements/essentiel.md)
 * [Règlement HRP](reglements/hrp.md)
-* [Règlement général](reglements/general.md)
-  * [Les fondamentaux du RP](reglements/roleplay.md)
+* [Règlement général](reglement-de-stryde-rp/general.md)
 * [Règlement légal](reglements/legal.md)
 * [Règlement illégal](reglements/illegal.md)
 * [Lexique RP](reglements/lexique.md)

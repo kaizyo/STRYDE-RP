@@ -86,5 +86,5 @@ layout:
 {% endhint %}
 
 {% hint style="info" %}
-Tu cherches un mot qui n'est pas ici ? Il est probablement dans l'[**Index A → Z**](../index-az.md).
+Tu cherches un mot qui n'est pas ici ? Il est probablement dans l'[**Index A → Z**](/broken/pages/82c79c744580bae5be6e5e0220ab1e0e289dd1cb).
 {% endhint %}

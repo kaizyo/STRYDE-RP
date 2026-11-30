@@ -33,7 +33,7 @@ Oui. Le serveur se joue en vocal : sans micro, tu ne pourras pas interagir.
 
 <summary>Je ne comprends pas un mot (RDM, metagaming…)</summary>
 
-Tout est dans l'[Index A → Z](../index-az.md) ou le [Lexique](../reglements/lexique.md).
+Tout est dans l'[Index A → Z](/broken/pages/82c79c744580bae5be6e5e0220ab1e0e289dd1cb) ou le [Lexique](../reglements/lexique.md).
 
 </details>
 
